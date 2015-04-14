@@ -4,8 +4,7 @@ genericNN is a [ROS](http://www.ros.org/) package providing a configurable artif
 
 Tested and evaluated :
 
-| | ROS distribution
-| Ubuntu Distribution | 
+ Ubuntu Distribution | ROS distribution
 ------------ | ------------ | ------------ 
 | Content from cell 1 | |
 | Content in the first column | |
